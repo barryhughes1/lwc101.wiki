@@ -212,3 +212,5 @@ insert contactsToInsert;
 6. Open the account 'Salesforce (Sandyford)' to view the map of locations.
 
 ![](https://devinthecloud.files.wordpress.com/2019/10/accountmap-2.png)
+
+![](https://devinthecloud.files.wordpress.com/2019/10/accountmap-3.png)
