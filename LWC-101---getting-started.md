@@ -106,3 +106,4 @@ Drag the 'Mobile Card' component on to the Account Page
 
 ![](https://devinthecloud.files.wordpress.com/2019/10/mobile-card-page-builder-2.png)
 
+![](https://devinthecloud.files.wordpress.com/2019/10/mobile-card-page-builder-3.png)
