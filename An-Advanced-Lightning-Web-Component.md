@@ -1,5 +1,10 @@
+The final (optional) part of the workshop is to add a more advanced LWC showing a geographical map with markers showing specific locations.
 
+This unit will create a LWC with html, javascript and xml files that will be displayed on the Account Record Page.
 
+Two versions of the LWC will be created - first displaying hard-coded locations in the javscript of places of interest in Dublin City. The second version will access the record ID of the Account and display its location and the location of any Contacts for the Account. Anonymous Block code is provided to display actual locations for an account based in Dublin City.
+
+## Account Locations (version 1)
 1. Create LWC called 'AccountLocations' with the following code:
 
 AccountLocations.html
@@ -10,7 +15,7 @@ AccountLocations.html
 </template>
 ```
 
-AccountLocations.js   (version 1)
+AccountLocations.js
 ```javascript
 import { LightningElement, api } from 'lwc';
 
@@ -58,7 +63,7 @@ export default class AccountLocationsMap2 extends LightningElement {
 }
 ```
 
-accountLocationsMap2.js-meta.xml
+accountLocations.js-meta.xml
 ```html
 <?xml version="1.0" encoding="UTF-8"?>
 <LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata" fqn="accountLocationsMap2">
@@ -82,10 +87,11 @@ accountLocationsMap2.js-meta.xml
 
 2. Add to the Account Record Page - right hand side. On Desktop and Mobile.
 
+![](https://devinthecloud.files.wordpress.com/2019/10/accountmap-1.png)
 
 ## Now Add Record Data to the Map displayed for an Account
 
-3. Create an Apex Class ‘accountLocationsMapController’.
+3. Create an Apex Class ‘accountLocationsMapController’ - this will return locations via a wrapper class.
 ```java
 public class accountLocationsMapController {
     
@@ -144,8 +150,7 @@ public class accountLocationsMapController {
 }
 ```
 
-4. Update Javascript File - AccountLocations.js   (version 2)
-Replace the javscript file with the following 
+4. Update Javascript File - AccountLocations.js - replace all of the code in the javscript file with the following 
 
 ```javascript
 import { LightningElement, api, track, wire } from 'lwc';
@@ -205,3 +210,5 @@ insert contactsToInsert;
 ```
 
 6. Open the account 'Salesforce (Sandyford)' to view the map of locations.
+
+![](https://devinthecloud.files.wordpress.com/2019/10/accountmap-2.png)
