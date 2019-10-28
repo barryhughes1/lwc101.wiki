@@ -95,3 +95,14 @@ CONTROLLER (JS)
 ```
 
 Step 4: Add the Aura Component 'MobileCard' to the Account Home Page
+
+Open an Account record in Lightning Experience and select 'Edit Page' from the Setup menu.
+
+![Edit Page](https://devinthecloud.files.wordpress.com/2019/10/mobile-card-page-builder-0.png)
+
+Drag the 'Mobile Card' component on to the Account Page
+
+![](https://devinthecloud.files.wordpress.com/2019/10/mobile-card-page-builder-1.png)
+
+![](https://devinthecloud.files.wordpress.com/2019/10/mobile-card-page-builder-2.png)
+
